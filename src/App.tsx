@@ -23,11 +23,18 @@ function App() {
   return (
     <>
       <Header/>
-      <NewServiceForm/>
+      <NewServiceForm onAddService={atualizaServices}/>
       <div className="bg-slate-900 min-h-screen">
         <div className="flex flex-wrap justify-center gap-20">
-          <ServiceCard nome="Felipe" modelo="iphone 13 pro" defeito="Tela Quebrada"/>
-          <ServiceCard nome="Zahara" modelo="S23 ultra" defeito="Display com defeito"/>
+          {services.map((service) => (
+            <ServiceCard
+            key={service.id}
+            nome={service.cliente}
+            modelo={service.aparelho}
+            defeito={service.defeito}
+            status={service.status}
+            />
+          ))}
         </div>
       </div>
     </>
