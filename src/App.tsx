@@ -2,12 +2,11 @@ import { useState } from "react";
 import { Header } from "./Components/Header"
 import { NewServiceForm } from "./Components/NewServiceForm"
 import { ServiceCard } from "./Components/ServiceCard"
+import type { ServiceOrder } from "./types/ServiceOrder";
 
 function App() {
   
-  const [nome, setNome] = useState("");
-  const[aparelho, setAparelho] = useState("");
-  const[defeito, setDefeito] = useState("");
+  const [services, setServices] = useState<ServiceOrder>([]);
 
   return (
     <>
