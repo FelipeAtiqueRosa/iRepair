@@ -3,5 +3,5 @@ export interface ServiceOrder{
     cliente: string;
     aparelho: string;
     defeito: string;
-    status: string;
+    status: boolean;
 }

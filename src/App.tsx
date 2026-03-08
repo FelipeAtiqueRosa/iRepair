@@ -6,7 +6,19 @@ import type { ServiceOrder } from "./types/ServiceOrder";
 
 function App() {
   
-  const [services, setServices] = useState<ServiceOrder>([]);
+  const [services, setServices] = useState<ServiceOrder[]>([]);
+
+  function atualizaServices(nome: string, modelo: string, estrago: string): void {
+    const newService: ServiceOrder = {
+      id: services.length + 1,
+      cliente: nome,
+      aparelho: modelo,
+      defeito: estrago,
+      status: true,
+    }
+
+    setServices([...services, newService]);
+  }
 
   return (
     <>
