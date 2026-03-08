@@ -23,7 +23,7 @@ export function NewServiceForm({ onAddService }: NewServiceFormProps){
             <input type="text" value={nome} onChange={(e) => setNome(e.target.value)} placeholder="Digite seu nome: " className="text-xl bg-amber-50 placeholder:text-black p-4 text-black"/>
             <input type="text" value={aparelho} onChange={(e) => setAparelho(e.target.value)} placeholder="Digite seu aparelho: " className="text-xl bg-amber-50 placeholder:text-black p-4 text-black"/>
             <input type="text" value={defeito} onChange={(e) => setDefeito(e.target.value)} placeholder="Digite o defeito: " className="text-xl bg-amber-50 placeholder:text-black p-4 text-black"/>
-            <button type="submit">Salvar</button>
+            <button type="submit" className="bg-blue-500 text-white px-6 py-2 rounded-md hover:bg-blue-600">Salvar</button>
         </form>
     );
 }

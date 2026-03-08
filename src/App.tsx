@@ -20,6 +20,17 @@ function App() {
     setServices([...services, newService]);
   }
 
+  function toggleStatus(id: number) {
+    const temp: ServiceOrder[] = [...services];
+    for (let i = 0; i < temp.length; i++){
+      if (id === temp[i].id) {
+        temp[i].status = !temp[i].status;
+        break;
+      }
+    }
+    setServices(temp);
+  }
+  
   return (
     <>
       <Header/>
