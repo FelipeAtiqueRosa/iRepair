@@ -30,7 +30,7 @@ function App() {
     }
     setServices(temp);
   }
-  
+
   return (
     <>
       <Header/>
@@ -44,6 +44,7 @@ function App() {
             modelo={service.aparelho}
             defeito={service.defeito}
             status={service.status}
+            onToggleStatus={() => toggleStatus(service.id)}
             />
           ))}
         </div>
